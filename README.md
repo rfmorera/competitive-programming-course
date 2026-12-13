@@ -1,6 +1,6 @@
 # Competitive Programming Course
 
-Rafael Fernández Morera’s course materials for ICPC training. The [online course index](https://rfmorera.com/icpc/#course-index) lists the same slides. The slides are in Spanish.
+Course materials for ICPC training. The [online course index](https://rfmorera.com/icpc/#course-index) lists the same slides. The slides are in Spanish.
 
 The course textbook is [*Guide to Competitive Programming*](https://link.springer.com/book/10.1007/978-3-030-39357-1) by Antti Laaksonen.
 
