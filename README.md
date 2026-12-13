@@ -23,3 +23,7 @@ El libro base es [*Guide to Competitive Programming*](https://link.springer.com/
 ## Extras
 
 - [Descomposición por centroides (PDF)](extras/descomposicion-por-centroides.pdf)
+
+## KFP team reference
+
+A contest notebook from the KFP team at Universidad Central de Las Villas, with Rafael Fernández Morera and Ruddy Guerrero Alvarez. [Download the PDF](team-references/kfp-2014/reference.pdf) or [browse the source and attribution](team-references/kfp-2014/).
